@@ -1,0 +1,3561 @@
+[
+ {
+  "docID": "S100TBIV",
+  "filerName": "株式会社アマガサ",
+  "edinetCode": "E03004",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "６期連続した営業損失及び営業キャッシュ・フローのマイナスの計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "財務施策により資金繰りの改善を図ります"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "必要であると判断した場合は行使価額の引き下げや追加的な資本増強による資金調達を検討"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "翌シーズンへ持ち越す在庫数を極力少なくし在庫回転率を向上させる"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "ＥＣ事業を軸とした事業収益の改善"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "新株予約権は 2020〜2022 年発行。期末までの調達累計 26.4 億円、未行使分の調達可能額 8.1 億円。"
+ },
+ {
+  "docID": "S100TIGC",
+  "filerName": "株式会社サマンサタバサジャパンリミテッド",
+  "edinetCode": "E03463",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "当社グループの流動比率（＝流動資産/流動負債）が61％となった"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "５期連続で営業損失、経常損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "保有不動産の売却により借入金の返済を進める"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "既存の借入金の返済期限の延長など"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "当社の資産効率の向上と手元資金の確保を目途として"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "株式会社コナカ（当社親会社）を引受先とする18億円のＡ種種類株式の発行"
+   },
+   "B4_capital_reduction": {
+    "value": true,
+    "quote": "Ａ種種類株式の発行と減資等の実施"
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "当社保有の有形固定資産の売却に関しまして、今後も適時に進めてまいります"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "製造原価低減への取り組み"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "当期末の流動比率は 76%。コナカから新規借入も受けている(B1b)。コナカとの株式交換・上場廃止予定。"
+ },
+ {
+  "docID": "S100TIZ5",
+  "filerName": "株式会社ラピーヌ",
+  "edinetCode": "E00605",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "取引金融機関からは借入金元本の返済猶予を受けており"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当連結会計年度においても営業損失が続く中"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "取引金融機関への借入元本返済猶予の依頼"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "当面の事業継続に必要な資金を確保しております"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "ジャストインタイムの納期コントロールによる在庫リスクの低減"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "固定経費の徹底的削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TIHQ",
+  "filerName": "クオンタムソリューションズ株式会社",
+  "edinetCode": "E05315",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失、経常損失、親会社株主に帰属する当期純損失を計上し、営業活動によるキャッシュ・フローがマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "今後必要となる事業資金の確保については"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新株予約権発行による資金調達を行いました"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "ＡＩ等関連事業の進展を図って参ります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TJA9",
+  "filerName": "株式会社アクアライン",
+  "edinetCode": "E31694",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "当連結会計年度末において現金及び預金残高は58,841千円であり"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "引き続き営業損失、経常損失及び親会社株主に帰属する当期純損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "メインバンクを中心とした取引金融機関などに対する資金支援の要請"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "資金繰りの安定化"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新株式の発行の検討"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "経費の見直しや固定費の削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "A2 は対応策の段落で現預金の残高(58,841 千円、前期末比 70,500 千円減)を明記したことによる。"
+ },
+ {
+  "docID": "S100TNDT",
+  "filerName": "株式会社　田　谷",
+  "edinetCode": "E04990",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当事業年度においても営業損失及び経常損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "必要となる資金についてもご支援いただけるよう良好な関係を継続"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "コストの徹底した管理"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "「金融機関以外からの調達」は形態不明で数えない。"
+ },
+ {
+  "docID": "S100TOFF",
+  "filerName": "株式会社メディアリンクス",
+  "edinetCode": "E01875",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "業績の安定化が図れるまでは新たな融資の検討は困難であるという見解"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "５期連続して営業損失、経常損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第17回新株予約権の発行による資金調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "徹底的なコスト削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TR16",
+  "filerName": "株式会社ジャパンディスプレイ",
+  "edinetCode": "E30481",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "重要な減損損失"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "７期連続で営業損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "新規借入（2023年５月から2024年２月まで計７回、元本総額335億円）を実施"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "手許資金確保の重要性に鑑み"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "いちごによる第13回新株予約権の行使要請（調達総額最大約1,734億円）"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "低効率資産の売却及び営業債権等の流動化"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "コストの更なる削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "東浦工場の建物の譲渡(2024 年 4 月完了)も B5。"
+ },
+ {
+  "docID": "S100TQ96",
+  "filerName": "株式会社熊本ホテルキャッスル",
+  "edinetCode": "E04551",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "306,741千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "前事業年度まで４期連続となる経常損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "主要取引銀行からの安定的な資金調達が継続されております"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "新たな商品開発と販売強化で対応しております"
+   }
+  },
+  "excluded": [
+   {
+    "item": "B4 減資",
+    "quote": "2021年度末に860,000千円の減資を実施",
+    "reason": "前期以前に完了(税務コストの削減が目的)"
+   },
+   {
+    "item": "B1b 資本性劣後ローン・借換",
+    "quote": "2021年度に、政府系金融機関から３億円の資本性劣後ローンの借入",
+    "reason": "前期以前に完了。資本性劣後ローンは負債で、B3 ではない"
+   },
+   {
+    "item": "B6 不採算部門の撤退",
+    "quote": "不採算部門からの撤退、人事制度改革により人件費削減を行い",
+    "reason": "前期以前に完了"
+   }
+  ],
+  "flags": {
+   "current_year_profit": true
+  },
+  "note": "当期は経常利益 135,442 千円。"
+ },
+ {
+  "docID": "S100TR8J",
+  "filerName": "株式会社海帆",
+  "edinetCode": "E31367",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当連結会計年度においても営業損失587,547千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "再生可能エネルギー事業に必要な資金に関しては、金融機関からの調達を予定しております"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "食材原価と人件費の管理を徹底して行い利益率の向上を図ります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "太陽光発電施設の売買は事業そのもので、B5 に数えない。"
+ },
+ {
+  "docID": "S100TT6T",
+  "filerName": "石垣食品株式会社",
+  "edinetCode": "E00471",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "73,206千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "在庫等に対して棚卸資産評価損等を計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "11期連続して親会社株主に帰属する当期純損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当の方法によって新株式の発行を行うことを決議"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "撤退や縮小を図ることで、利益の確保を図ってまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "新株の発行(後発事象)で債務超過は解消の見込み。"
+ },
+ {
+  "docID": "S100TPLJ",
+  "filerName": "株式会社ジーネクスト",
+  "edinetCode": "E36398",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続的に営業損失が発生していることに加え、営業活動によるキャッシュ・フローもマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "金融機関との特殊当座借越契約"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "322,321千円の現金及び預金を保有しており"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "コストマネジメントを実行してまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "赤字サービスの停止・撤退は売却を伴わず B6。"
+ },
+ {
+  "docID": "S100TSUW",
+  "filerName": "東京ボード工業株式会社",
+  "edinetCode": "E31123",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "期限の利益喪失の権利行使をしない旨の同意を得ており"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失・経常損失は７期連続"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "継続的な支援をいただけるよう定期的に協議を行ってまいります"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "キャッシュフローの改善と財務体質の強化を図り"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "生産性の向上と収益構造の改善"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "A3: 抵触の明記はないが、財務制限条項について権利不行使の同意を得ている。"
+ },
+ {
+  "docID": "S100TSUR",
+  "filerName": "株式会社　極楽湯ホールディングス",
+  "edinetCode": "E04727",
+  "element": "連結",
+  "gc_status": "resolved_label_error",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": false,
+    "quote": null
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": false,
+    "quote": null
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "注記は解消済み(class 2 のラベルの誤り)。"
+ },
+ {
+  "docID": "S100TS3A",
+  "filerName": "株式会社ソフトフロントホールディングス",
+  "edinetCode": "E05297",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "手元流動性の確保に支障が生じる可能性もある"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当連結会計年度においても、営業損失164,411千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "積極的に資本業務提携やM&Aによる業容の拡大"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "グループ全体の効率化や合理化を図ってまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "B3 は弱い。過去の資本業務提携は資金調達目的だったが、今後の提携の形態は未特定。"
+ },
+ {
+  "docID": "S100TWFX",
+  "filerName": "株式会社フルッタフルッタ",
+  "edinetCode": "E31035",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続して営業損失、経常損失、当期純損失及び営業キャッシュ・フローのマイナスを計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "売上拡大で資金確保を図る"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新株予約権の行使等も含めた資本政策"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "黒字化へ向けた事業部門別取り組み"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TODR",
+  "filerName": "アーキテクツ・スタジオ・ジャパン株式会社",
+  "edinetCode": "E30119",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続して重要な営業損失、経常損失及び親会社株主に帰属する当期純損失を計上し、営業活動によるキャッシュ・フローはマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "資金の手元流動性の確保と財務体質の改善を図りました"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当増資により264,000千円の資金調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "固定費の削減に努めてまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "展示場の撤退は売却を伴わず B6。"
+ },
+ {
+  "docID": "S100TWQJ",
+  "filerName": "東邦亜鉛株式会社",
+  "edinetCode": "E01308",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "固定資産の減損損失21,763百万円"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "親会社株主に帰属する当期純損失が46,452百万円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "契約期限の更新や更なる支援が必要となった場合に支援が得られるよう、金融機関と緊密な連携"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "現金及び預金13,409百万円を保有する"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "資本性資金の導入も検討する"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "保有鉱山の閉山や売却などにより早期に事業撤退する"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "徹底的なコスト削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "連結純資産 2,705 百万円で債務超過ではない。B3 の「資本性資金」は優先株か資本性ローンか未特定。"
+ },
+ {
+  "docID": "S100TK4Z",
+  "filerName": "クボテック株式会社",
+  "edinetCode": "E02337",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "６期連続して営業損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "米国セグメントの3Dソリューションシステム製品の販売拡大"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TQZW",
+  "filerName": "一畑電気鉄道株式会社",
+  "edinetCode": "E04124",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "2,666,167千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "シンジケートローン契約の財務制限条項に抵触しております"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "親会社株主に帰属する当期純損失854,148千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "期限の利益喪失の権利行使をしない旨の同意を得ております"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "「構造改革計画」に基づき、経営再建に取り組んでおります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TXAW",
+  "filerName": "株式会社イー・ロジット",
+  "edinetCode": "E36405",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "当連結会計年度末において債務超過になる"
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "現金及び預金が大幅に減少いたしました"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失、経常損失及び親会社株主に帰属する当期純損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "総額500,000千円の借入枠を設定"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "閉鎖費用及び運転資金を機動的に調達するため"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "増資を含めた資金調達を検討してまいります"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "固定費の中でも特に比率の大きい賃借料の削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "FC の 3 拠点の閉鎖は売却を伴わず B6。"
+ },
+ {
+  "docID": "S100TXSX",
+  "filerName": "株式会社ＳＤＳホールディングス",
+  "edinetCode": "E05452",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "損失が継続することで資金繰りに懸念が生じる可能性があります"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "経常損失51,085千円、親会社株主に帰属する当期純損失105,390千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "借入金を含めた資金調達の協議を進めております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "営業利益及びキャッシュ・フローの確保"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "将来的な増資の可能性も考慮しつつ"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "販売費及び一般管理費の削減を推進"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "当期は営業利益 25,661 千円だが経常損失。"
+ },
+ {
+  "docID": "S100TVRZ",
+  "filerName": "日本電解株式会社",
+  "edinetCode": "E36698",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "手元資金と比べて短期借入金及び１年内返済予定の長期借入金の残高の水準が高い"
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "当該借入金の返済が困難な状況にあります"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失、経常損失及び親会社株主に帰属する当期純損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "取引先金融機関から期限の利益等の喪失の権利行使をしないことに合意を得ている"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "事業及び運転資金の安定的な確保と維持に努める"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "テックス・テクノロジー株式会社との間で資本業務提携契約を締結"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "保有資産の売却"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "製造コスト低減を図ります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "財務制限条項にも抵触。"
+ },
+ {
+  "docID": "S100TY3E",
+  "filerName": "ヒロタグループホールディングス株式会社",
+  "edinetCode": "E00390",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "148,240千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "固定資産の減損損失を155,489千円計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業キャッシュ・フローのマイナスを継続しており、営業損失380,359千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "銀行借入及び重要な後発事業に記載の通り限度付借入契約を締結し資金確保を行っております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "資金確保を行っております"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "生産原価率の低減に努めてまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TV3Q",
+  "filerName": "株式会社ベクターホールディングス",
+  "edinetCode": "E05112",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "763,804千円の営業損失を計上し、営業キャッシュ・フローも1,214,482千円と大幅なマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "キャッシュ・フローの改善も図ります"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "前渡金や未収入金等の回収"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "売上高の増加及び営業収益の獲得を計画しております"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TY6O",
+  "filerName": "ウィルソン・ラーニング　ワールドワイド株式会社",
+  "edinetCode": "E04916",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "今後追加の運転資金が必要になることが想定されますが"
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "金融機関等からの新たな資金調達について見通しが得られている状況にはありません"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失556,468千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "必要な資金を確保し"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新株の発行やグループ内の資金を移動させること"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "人件費や業務委託費の見直しを行い"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "新規融資の申請は実現していない(B1b に数えない)。"
+ },
+ {
+  "docID": "S100TYBD",
+  "filerName": "燦キャピタルマネージメント株式会社",
+  "edinetCode": "E03745",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当連結会計年度においても、営業損失、経常損失、親会社株主に帰属する当期純損失を計上しており"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "人員削減も含めた経費の削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100TY1S",
+  "filerName": "株式会社創建エース",
+  "edinetCode": "E00288",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "必要な資金の調達が困難となり、債務超過に陥る可能性が潜在"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "滞留債権の発生に伴い貸倒引当金繰入額を計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "1,509,864千円の親会社株主に帰属する当期純損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "金融機関等より新規借入枠として総額1,500,000千円を確保"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "営業利益及びキャッシュ・フローの良化"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第27回新株予約権の行使により644,000千円を調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "継続的に原価の低減、無駄の削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "債務超過は将来の可能性で、A1 は偽。"
+ },
+ {
+  "docID": "S100U0RZ",
+  "filerName": "ＥＮＥＣＨＡＮＧＥ株式会社",
+  "edinetCode": "E36130",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "1,479,226千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "財務制限条項に抵触しております"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失2,125,017千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "一部の取引金融機関からの早期返済の要求に応じた"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "継続的な支援をいただけるよう努めております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "「EV充電事業」における投資に当面必要な資金を確保しております"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新株式を発行し、総額3,999,899千円の資金を調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "広告宣伝活動の効率的な運用を進め、収益力の強化"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "B1a の早期返済と B3 の新株発行は後発事象。"
+ },
+ {
+  "docID": "S100U2VU",
+  "filerName": "株式会社スリー・ディー・マトリックス",
+  "edinetCode": "E25884",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失2,117,039千円及び営業キャッシュ・フローのマイナス1,899,876千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "株式会社りそな銀行とコミットメントライン契約を締結"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "安定的な事業資金の確保に取り組んでおります"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第35回新株予約権の全部権利行使により1,688,450千円"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "マーケティング費用を含む営業経費を削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "第 8 回 CB は当期中に発行し、当期中に満期償還したので B1a・B1b に数えない(criteria §3)。"
+ },
+ {
+  "docID": "S100UB0Y",
+  "filerName": "サイバーステップ株式会社",
+  "edinetCode": "E05601",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "当社グループの資金繰りに重要な懸念が生じている"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失1,455百万円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "事業資金の安定的な確保と維持"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による新株式の発行による資金調達を実施"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "事業売却及び子会社閉鎖を進める"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "外注先の再検討による外注費用の削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100UFNB",
+  "filerName": "株式会社Ｂｉｒｄｍａｎ",
+  "edinetCode": "E34748",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "1,446,953千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "当面の資金繰りにも懸念が生じている"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失1,840,223千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "適宜運転資金確保のための協議を行いました"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "残りの新株予約権が行使された場合には、追加で1,052,088千円"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "販売費及び一般管理費の削減を推進"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "顧問(現取締役)との運転資金の協議は形態不明で、B1b に数えない。"
+ },
+ {
+  "docID": "S100UFOA",
+  "filerName": "株式会社オウケイウェイヴ",
+  "edinetCode": "E05587",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "2020年６月期以降継続して営業損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "現物出資（借入金の株式化）により、191,664千円の新株発行"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "取引金融機関等に対しても、引き続き協力を頂くための協議"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "運転資金の安定的な確保と維持"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "資本の増強策の可能性についても検討しております"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "前連結会計年度より大幅なコスト削減を実施"
+   }
+  },
+  "excluded": [
+   {
+    "item": "A1 債務超過",
+    "quote": "債務超過は解消しております",
+    "reason": "当期末で解消済み(純資産 185,891 千円)"
+   },
+   {
+    "item": "A4 資産の毀損",
+    "quote": "のれんの減損損失437,621千円",
+    "reason": "2022 年 6 月期・2023 年 6 月期の過年度分"
+   }
+  ],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "DES(2023 年 9 月、当期中)は B1a と B3。子会社の解散・清算はグループ内資金の活用で、B5 に数えない。"
+ },
+ {
+  "docID": "S100UUP0",
+  "filerName": "株式会社ＡＮＡＰ",
+  "edinetCode": "E30020",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "純資産が△2,077,147千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "５期連続で、営業損失・経常損失・当期純損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "取引金融機関を含む６社に対する債務1,399,999千円の債権放棄"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "資金繰りの安定と自己資本の充実を図ってまいります"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による普通株式及び第三者割当による第６回新株予約権の発行"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "新たな仕入チャネルの確立によるコスト削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "事業再生 ADR(後発事象)。ADR の「金融支援」は債権放棄として B1a に数えた。"
+ },
+ {
+  "docID": "S100UVHD",
+  "filerName": "株式会社ジー・スリーホールディングス",
+  "edinetCode": "E24998",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "計画していた資金調達も中止となった"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失、経常損失、親会社株主に帰属する当期純損失及びマイナスの営業キャッシュ・フロー"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "金融機関による調達も含め"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "運転資金の確保"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "エクイティファイナンスによる資金調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "販売用不動産として保有する太陽光発電所は、売却活動を幅広に進めており"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "固定費の削減が進み"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100UVKO",
+  "filerName": "株式会社ライトオン",
+  "edinetCode": "E03240",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "その遂行に必要な資金は、現時点で確保できておりません"
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "財務制限条項に抵触しております"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失5,000百万円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "継続的な支援をいただけるよう努めております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "必要な資金の確保及び維持を図っております"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "有限会社藤原興産を引受人とする第三者割当増資"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "滞留在庫及び回転率の低い継続在庫の大幅圧縮による在庫水準の適正化"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "不採算店舗の大規模な退店による収益性の向上"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "純資産 315 百万円で債務超過ではない。"
+ },
+ {
+  "docID": "S100UZAD",
+  "filerName": "アクセルマーク株式会社",
+  "edinetCode": "E05707",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "重要な営業損失、経常損失及び当期純損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "本新株予約権が行使された場合には、総額1,211百万円を調達できる見込み"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "販売費及び一般管理費の削減を推進"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100V05N",
+  "filerName": "株式会社オルトプラス",
+  "edinetCode": "E27280",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失452,772千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "必要に応じて事業資金の確保を図ってまいります"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による新株式の発行により276,728千円"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "全社的なコスト削減活動を継続して進めてまいります"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100V0YN",
+  "filerName": "株式会社ピクセラ",
+  "edinetCode": "E02075",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "７期連続で営業損失を計上していること及び11期連続で営業活動によるキャッシュ・フローがマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "第10回無担保普通社債150,000千円及び第11回無担保普通社債600,000千円を発行しました"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "必要に応じて事業資金の確保を図ってまいります"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第20回新株予約権が権利行使された場合には、1,500,000千円"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "当社グループ全従業員の約26%の人員削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100V171",
+  "filerName": "株式会社サイバー・バズ",
+  "edinetCode": "E35089",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "返済条件等に関する協議を実施した結果、2024年５月29日に任意の期限前弁済を行っております"
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "貸倒引当金繰入額2,202,612千円を計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "多額の営業損失を計上した"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "2024年５月29日に任意の期限前弁済を行っております"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "継続的にご支援いただける可能性は高いものと考えております"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "更なる売上成長を図るために"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "資金調達の協議(金融機関・主要株主)は形態不明で数えない。"
+ },
+ {
+  "docID": "S100VAUY",
+  "filerName": "津田駒工業株式会社",
+  "edinetCode": "E01524",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "前期まで５期継続して営業損失及び経常損失を計上していた"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "資金計画には主要金融機関からの借入更新が含まれている"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "キャッシュ・フロー確保に向けた対応策"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "売却の意思決定を行った政策保有株式について、相手企業との同意の内容や株式相場を勘案したうえで売却を実施していく"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "売価改善と原価低減を両立"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": true
+  },
+  "note": "当期は黒字転換。"
+ },
+ {
+  "docID": "S100VBJB",
+  "filerName": "ＡＳＡＨＩ　ＥＩＴＯホールディングス株式会社",
+  "edinetCode": "E01176",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "十分な収益力及び財務体質の改善に至っていない状況"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による新株式及び新株予約権の発行を決議"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "販売及び生産拠点の集約など事業体制のスリム化"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "A5 は損失の明記がなく、収益力の不足による。"
+ },
+ {
+  "docID": "S100VEU5",
+  "filerName": "カルナバイオサイエンス株式会社",
+  "edinetCode": "E00987",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "当連結会計年度末時点の手許資金では十分でない可能性"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": false,
+    "quote": null
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "営業キャッシュ・フローによる資金確保"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "売上の拡大に取り組み"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "疑義の根拠は研究開発資金の不足で、損失は根拠に挙げていない(A5 は偽)。「調達方法については、金融機関と継続的に協議」は形態不明で数えない。"
+ },
+ {
+  "docID": "S100VGRC",
+  "filerName": "株式会社ゴルフダイジェスト・オンライン",
+  "edinetCode": "E05391",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "3,035千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "財務制限条項に抵触しました"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失823,718千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "当該金融機関に対して期限の利益喪失請求の権利行使を猶予いただくよう"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "コスト管理の徹底"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "優先株主への償還請求権の猶予の申し入れもある。"
+ },
+ {
+  "docID": "S100VFWK",
+  "filerName": "株式会社千趣会",
+  "edinetCode": "E03092",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "３期連続で重要な営業損失及び親会社株主に帰属する当期純損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": true,
+    "quote": "不動産の売却等も含めた資金創出により2025年７月に返済を行う予定"
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "上記コミットメントライン契約による45億円の借入を行っております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "現金及び預金26億54百万円を保有する"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "不動産の売却等"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "通信販売事業の抜本改革"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "当座借越の期限延長もある。"
+ },
+ {
+  "docID": "S100VHDJ",
+  "filerName": "株式会社モブキャストホールディングス",
+  "edinetCode": "E26596",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "９期連続して営業損失、経常損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "200百万円の社債の発行"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "689百万円の新株予約権の発行および行使による資金調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "営業投資有価証券（「米国法人エンハンス」株式）の一部を譲渡"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "主要コスト削減の効果の持続"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "ライセンス IP 事業の譲渡も当期中(B5)。"
+ },
+ {
+  "docID": "S100VHNJ",
+  "filerName": "株式会社倉元製作所",
+  "edinetCode": "E01205",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "再生フェーズから再成長フェーズへの転換に向けた資金調達等の課題"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "前事業年度において、営業損失407百万円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新たなエクイティファイナンスも含めた更なる資金調達も検討"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "原価低減・電力費削減などの全社コスト削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": true
+  },
+  "note": "当期は営業利益 95 百万円。A2 は資金調達の課題が未解決であることによる。"
+ },
+ {
+  "docID": "S100VIQH",
+  "filerName": "株式会社ラックランド",
+  "edinetCode": "E04914",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "事業継続のためには一定水準の運転資金が不可欠である"
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "新規の借入取引に懸念が残る"
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": false,
+    "quote": null
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "期限延長の変更契約を締結しております"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "直近の状況変化を見据えた資金繰り計画"
+   },
+   "B3_equity_raise": {
+    "value": false,
+    "quote": null
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": false,
+    "quote": null
+   }
+  },
+  "excluded": [
+   {
+    "item": "A3 新規融資の停止",
+    "quote": "一時的に短期借入金の借換えを含む新規の融資が認められない状況となっておりました",
+    "reason": "延滞扱いは解消済み。ただし新規借入の懸念は残る(A3 は真)"
+   }
+  ],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "損失は根拠に挙げていない(A5 は偽)。P/L 策もない。「借入金返済計画の策定・提示」は通常の約定返済の説明で、B1a に数えない。"
+ },
+ {
+  "docID": "S100VIQU",
+  "filerName": "株式会社ｅｎｉｓｈ",
+  "edinetCode": "E27047",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失815,689千円、マイナスの営業キャッシュ・フロー966,899千円"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "複数社の取引金融機関や協業先と良好な関係性を築いており"
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第17回及び第18回新株予約権が2024年７月29日までにすべて行使された結果、1,263,285千円"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "それらの事業譲渡・配信終了も視野に対応する方針"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "運営体制の見直しを継続的に行うことによりコスト削減を図る"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100VI4M",
+  "filerName": "アジャイルメディア・ネットワーク株式会社",
+  "edinetCode": "E33868",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "当連結会計年度においても重要な営業損失"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "今後も資本政策について多角的な検討を進めてまいります"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "事業の多角化を推進"
+   }
+  },
+  "excluded": [
+   {
+    "item": "A1 債務超過",
+    "quote": "当連結会計年度末において債務超過は解消されています",
+    "reason": "当期末で解消済み"
+   }
+  ],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100VGW5",
+  "filerName": "株式会社ジェイホールディングス",
+  "edinetCode": "E05241",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "債務超過となっていることから"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "営業損失、経常損失、親会社株主に帰属する当期純損失及び営業キャッシュ・フローのマイナスを計上し、債務超過"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による第８回新株予約権の発行を決議"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "本社費の削減に取り組む"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "債務超過は後発事象(2025 年 1 月の新株予約権)で解消済みだが、当期末は債務超過(A1 は真)。Web 子会社の解散・清算は売却を伴わず B6。"
+ },
+ {
+  "docID": "S100VJ1A",
+  "filerName": "アンジェス株式会社",
+  "edinetCode": "E05301",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続的に営業損失及び営業キャッシュ・フローのマイナスを計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": false,
+    "quote": null
+   },
+   "B2_cash_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第45回新株予約権（第三者割当て）を発行"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "契約一時金・マイルストーンや開発協力金を受け取る"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "第 1 回普通社債 13 億円は当期中に発行・償還済みで、B1a・B1b に数えない。CB 13 億円は株式に転換済み(B3)。"
+ },
+ {
+  "docID": "S100VJ5A",
+  "filerName": "株式会社モンスターラボホールディングス",
+  "edinetCode": "E38477",
+  "element": "個別",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "3,725,848千円の債務超過"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": true,
+    "quote": "借入金元本の返済猶予を受けております"
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "関係会社への投融資に係る損失を多額に計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "２期連続での重要な営業損失及び営業キャッシュ・フローのマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "取引金融機関と弁済猶予依頼"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "資金状況改善の早急な実現"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "株式会社山陰合同銀行を割当先とした総額3,300,000千円のA種種類株式"
+   },
+   "B4_capital_reduction": {
+    "value": true,
+    "quote": "資本金及び資本準備金の額の減少、並びに剰余金の処分"
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "ＥＭＥＡに属する連結子会社の破産手続開始決定や株式譲渡"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "グループ全体での人員削減"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "個別の注記。A 種種類株式の発行と減資は後発事象。"
+ },
+ {
+  "docID": "S100VIUO",
+  "filerName": "ピクセルカンパニーズ株式会社",
+  "edinetCode": "E02949",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": true,
+    "quote": "当連結会計年度末は、債務超過となりました"
+   },
+   "A2_liquidity": {
+    "value": false,
+    "quote": null
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": false,
+    "quote": null
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続して重要な営業損失、経常損失及び親会社株主に帰属する当期純損失を計上"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "支援者からの借入"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "運転資金の確保"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "新たなエクイティファイナンスも含めた更なる資金調達"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": false,
+    "quote": null
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "グループ全体の抜本的なコスト見直し"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": ""
+ },
+ {
+  "docID": "S100VJEK",
+  "filerName": "ウインテスト株式会社",
+  "edinetCode": "E02083",
+  "element": "連結",
+  "gc_status": "active",
+  "concerns": {
+   "A1_insolvency": {
+    "value": false,
+    "quote": null
+   },
+   "A2_liquidity": {
+    "value": true,
+    "quote": "運転資金となる現預金が計画より減少することとなりました"
+   },
+   "A3_debt_covenants": {
+    "value": false,
+    "quote": null
+   },
+   "A4_asset_impairment": {
+    "value": true,
+    "quote": "574,470千円の棚卸資産評価損（売上原価）を計上"
+   },
+   "A5_pl_cf": {
+    "value": true,
+    "quote": "継続的な営業損失及び営業キャッシュ・フローのマイナス"
+   }
+  },
+  "actions": {
+   "B1a_debt_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B1b_debt_maintain_or_add": {
+    "value": true,
+    "quote": "同社及び金融機関からの資金調達の施策を継続して実施"
+   },
+   "B2_cash_liquidity": {
+    "value": true,
+    "quote": "新規事業の展開資金を確保する"
+   },
+   "B3_equity_raise": {
+    "value": true,
+    "quote": "第三者割当による新株予約権の発行を決議"
+   },
+   "B4_capital_reduction": {
+    "value": false,
+    "quote": null
+   },
+   "B5_asset_disposal": {
+    "value": true,
+    "quote": "当該棚卸資産に関しましては、2025年以降出荷される製品にすべて組み込む予定"
+   },
+   "B6_pl_reform": {
+    "value": true,
+    "quote": "事業構造の見直し"
+   }
+  },
+  "excluded": [],
+  "flags": {
+   "current_year_profit": false
+  },
+  "note": "A2 は財務施策の段落で現預金の減少を明記したことによる。B5 は在庫の消化の予定で、弱い。"
+ }
+]
